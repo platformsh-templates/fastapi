@@ -236,11 +236,11 @@
         },
         "starlette": {
             "hashes": [
-                "sha256:46888dc77b765c260339ff1e0a60e99af9b3b7b2c99406f82659aa38d2fa289a",
-                "sha256:7a64dce8da5876dbb8d5d2e973c1c46e72afcdaa1ad69635a8162913e60c3649"
+                "sha256:1b1fea89bb142be4c71d5f5570ad4f113a418c5909c5bb351a69a041a4cd89dc",
+                "sha256:90b90d0111f9dee1411d613b4a57efb31e6cd8c3f506efddd5f7b15dd32e1aa1"
             ],
             "markers": "python_version >= '3.11'",
-            "version": "==1.11.1"
+            "version": "==1.11.2"
         },
         "typing-extensions": {
             "hashes": [
