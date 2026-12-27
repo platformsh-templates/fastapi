@@ -50,11 +50,11 @@
         },
         "fastapi": {
             "hashes": [
-                "sha256:2abdef5085a70245d5e87ba742ef791abf14417879a9cd4471192712b967df64",
-                "sha256:7d3b4f4377ac398b9e5ccb4bce7aa51f59151b871c6589cb09d5f6ec13e49706"
+                "sha256:2c3bdf812f96a5c4da374312e888acf53616422f1bd37245ad012d8fd8fb1538",
+                "sha256:36fc8b54417050d6f22dda732c604764e0a433130430019cca8b9ade5ebca995"
             ],
             "index": "pypi",
-            "version": "==0.168.5"
+            "version": "==0.169.1"
         },
         "h11": {
             "hashes": [
